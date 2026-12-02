@@ -1,4 +1,4 @@
-# CNN Image Classification and Transfer Learning
+# Design and Evaluation of CNNs for Image Classification Using Transfer Learning
 
 A collection of deep learning experiments focused on the design, implementation, optimization, and evaluation of Convolutional Neural Networks (CNNs) for image classification. This project explores custom CNN architectures, hyperparameter tuning, and transfer learning using pretrained models, with experiments conducted on Tiny ImageNet and Office Object Detection datasets.
 
